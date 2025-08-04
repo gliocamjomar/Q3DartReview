@@ -1,0 +1,50 @@
+void main() { 
+  
+  double celsius = 25.0;
+  double fahrenheit = 100.0;
+  
+  print  ('===Temperature Comverter===');
+  
+  double convertedToF = celsiusTofahrenheit(celsius);
+  print('${celsius}°C = ${convertedToF.toStringAsFixed(1)}°F');
+  
+  
+  double convertedToC = fahrenheitToCelsius(fahrenheit);
+  print('${fahrenheit}°F = ${convertedToC.toStringAsFixed(2)}°C');
+  
+  describeWeather(celsius);
+  describeWeather (5.0);
+  describeWeather (32.5);
+  describeWeather (-8.0);
+  
+}   
+
+double celsiusTofahrenheit(double celsius){
+  
+  return F (celsius * 9/5) + 32;
+  
+}
+
+double fahrenheitToCelsius(double fahrenheit){
+  
+  return C = (fahrenheit - 32) * 5/9;
+  
+}
+
+void describeWeather(double celsius) {
+   String description;
+   String activity;
+ 
+  if(celsius >=5.0) {
+    description = 'Extremly Hot';
+    activity = 'Avoid outdorr activites during peak hours!';
+  } else if (celsius >= 32.5) {
+    description = 'Warm and Pleasant';
+    activity = 'Greate Weather for outdoor acivities!';
+  
+  print ('${celsius.toStringAsFixed(1)}°C: $description - $activity');
+}
+
+ 
+
+
